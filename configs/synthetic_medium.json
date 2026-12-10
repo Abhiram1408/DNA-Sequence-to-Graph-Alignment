@@ -1,0 +1,9 @@
+{
+  "reference_length": 250,
+  "variation_sites": 35,
+  "num_reads": 50,
+  "error_rate": 0.05,
+  "insertion_variant_probability": 0.2,
+  "deletion_variant_probability": 0.1,
+  "seed": 43
+}
